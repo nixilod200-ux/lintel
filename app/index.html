@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lintel für Android</title>
+<meta name="description" content="Richte das Handy auf ein Haus und sieh Baujahr, Denkmalschutz und Umgebung. Kostenlos, für die Schweiz.">
+<meta property="og:title" content="Lintel für Android">
+<meta property="og:description" content="Richte das Handy auf ein Haus und sieh Baujahr, Denkmalschutz und Umgebung.">
+<meta property="og:image" content="https://nixilod200-ux.github.io/lintel/app/symbol.png">
+<link rel="icon" href="symbol.png">
+<style>
+  :root { --nacht: #1f1630; --feld: #2c2142; --hell: #fbf4ea; --leise: #c9bdd8; --gold: #f2cf7e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--nacht); color: var(--hell); line-height: 1.55;
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 60rem; margin: 0 auto; padding: 1.25rem 1.25rem 4rem; }
+  nav { display: flex; gap: 1.25rem; justify-content: flex-end; }
+  a { color: var(--gold); }
+  .kopf { display: flex; gap: 1.1rem; align-items: center; margin: 1.5rem 0 1rem; }
+  .kopf img { width: 84px; height: 84px; border-radius: 18px; }
+  h1 { font-size: 2.4rem; line-height: 1.1; margin: 0; }
+  h2 { font-size: 1.3rem; margin: 2.5rem 0 .6rem; }
+  p, li { max-width: 40rem; }
+  .gross { font-size: 1.2rem; margin: 0 0 1.4rem; }
+  .laden { display: inline-block; background: var(--gold); color: #241a12; font-weight: 700; font-size: 1.1rem;
+           text-decoration: none; padding: .85rem 1.4rem; border-radius: 8px; border-bottom: 5px solid #b8893a; }
+  .laden:hover { background: #ffe09a; }
+  a:focus-visible { outline: 3px solid var(--hell); outline-offset: 3px; }
+  .leise { color: var(--leise); font-size: .95rem; }
+  .bilder { display: flex; gap: .9rem; overflow-x: auto; margin: 2rem 0 0; padding-bottom: .8rem; }
+  .bilder img { width: 220px; height: 391px; border-radius: 10px; flex: none; }
+  code { font-size: .82rem; word-break: break-all; }
+  li { margin-bottom: .45rem; }
+  section + section { border-top: 1px solid #46385f; margin-top: 3.5rem; padding-top: 1rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#de">Deutsch</a><a href="#en">English</a></nav>
+
+<section id="de">
+<div class="kopf"><img src="symbol.png" alt=""><h1>Lintel</h1></div>
+<p class="gross">Richte das Handy auf ein Haus und sieh Baujahr, Denkmalschutz und Umgebung.</p>
+<a class="laden" href="lintel-0.1.apk" download>App herunterladen</a>
+<p class="leise">Fassung 0.1, 27,5 MB, kostenlos. Für Handys mit Android 11 oder neuer und ARCore.</p>
+<div class="bilder" tabindex="0" role="group" aria-label="Bilder aus der App">
+<img src="zeitreise.webp" alt="Altes Foto von 1910 am echten Ort">
+<img src="wetter.webp" alt="Pixel-Karte mit Wolken und Abendrot">
+<img src="hauskarte.webp" alt="Karte eines Hauses mit Denkmalschutz und alten Fotos">
+<img src="tram.webp" alt="Abfahrten eines Trams in Zürich">
+<img src="zeitregler.webp" alt="Die Stadt im Jahr 1911">
+<img src="jahreszeiten.webp" alt="Die Karte in vier Jahreszeiten">
+<img src="lexikon.webp" alt="Lexikon der Baustile">
+</div>
+<h2>So installierst du Lintel</h2>
+<ol>
+<li>Öffne diese Seite auf dem Handy und tippe auf „App herunterladen“.</li>
+<li>Öffne die Datei. Android fragt, ob dein Browser Apps installieren darf. Erlaube es nur für diese Installation und schalte es danach wieder aus.</li>
+<li>Öffne Lintel und erlaube Kamera und Standort. Fehlen die Google Play-Dienste für AR, bietet die App sie beim ersten Start an.</li>
+</ol>
+<h2>Gut zu wissen</h2>
+<ul>
+<li>Das ist eine frühe Fassung ausserhalb von Google Play. Google hat sie nicht geprüft, und sie aktualisiert sich nicht von selbst.</li>
+<li>Kommt Lintel später in den Play Store, musst du diese Fassung zuerst entfernen. Dein Album geht dabei verloren.</li>
+<li>Die App funktioniert in der Schweiz. Am meisten Angaben gibt es in der Stadt Zürich.</li>
+<li>Kein Konto, keine Werbung. <a href="../">Datenschutzerklärung</a></li>
+<li>Fehler oder Fragen: <a href="mailto:nixilod200@gmail.com">nixilod200@gmail.com</a></li>
+</ul>
+<p class="leise">Prüfsumme (SHA-256): <code>0dd89c0ebd11d5f25a6b7fabc7fb4ba5dd5e2c07285956f2c9412a2e595fce72</code></p>
+</section>
+
+<section id="en" lang="en">
+<h1>Lintel</h1>
+<p class="gross">Point your phone at a building and see when it was built, its heritage status and what is nearby.</p>
+<a class="laden" href="lintel-0.1.apk" download>Download the app</a>
+<p class="leise">Version 0.1, 27.5 MB, free. For phones with Android 11 or newer and ARCore.</p>
+<h2>How to install Lintel</h2>
+<ol>
+<li>Open this page on your phone and tap “Download the app”.</li>
+<li>Open the file. Android asks whether your browser may install apps. Allow it for this installation only and switch it off again afterwards.</li>
+<li>Open Lintel and allow camera and location. If Google Play Services for AR is missing, the app offers it on first start.</li>
+</ol>
+<h2>Good to know</h2>
+<ul>
+<li>This is an early version outside Google Play. Google has not reviewed it, and it does not update itself.</li>
+<li>If Lintel comes to the Play Store later, you have to remove this version first. Your album is lost when you do.</li>
+<li>The app works in Switzerland. The City of Zurich has the most details.</li>
+<li>No account, no ads. <a href="../#en">Privacy policy</a></li>
+<li>Problems or questions: <a href="mailto:nixilod200@gmail.com">nixilod200@gmail.com</a></li>
+</ul>
+</section>
+</main>
+</body>
+</html>
